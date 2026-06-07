@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Jua:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Agendar Citas - PRO_CLINIC</title>
+</head>
+<body>
+
+<header>
+    <h1>Citas - PRO_CLINIC</h1>
+    <img width="250" align="center" src="logosinfondo.png" alt="Logo PRO_CLINIC">
+    <p>Ingrese los datos de la consulta para agendar la cita médica en la agenda de PRO_CLINIC.</p>
+</header>
+
+<main>
+    <div class="form-container">
+        <form action="altas_citas.html" method="POST">
+            
+            <div class="form-group">
+                <label>Folio:</label>
+                <input type="text" name="folio" placeholder="Ej: C-1001" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Hora:</label>
+                <input type="text" name="hora" placeholder="Ej: 09:00 o 16:30" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Turno:</label>
+                <select name="turno" required>
+                    <option value="" disabled selected>Seleccione el turno</option>
+                    <option value="MAÑANA">MAÑANA</option>
+                    <option value="TARDE">TARDE</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>Paciente:</label>
+                <input type="text" name="paciente" placeholder="Ej: Lucía Mendoza" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Médico Responsable:</label>
+                <input type="text" name="medico_responsable" placeholder="Ej: Dra. Elena Torres" required>
+            </div>
+        
+            <div class="form-group">
+                <label>Consultorio:</label>
+                <input type="text" name="consultorio" placeholder="Ej: 201" required>
+            </div>
+
+            <div class="form-group">
+                <label>Motivo de Consulta / Receta:</label>
+                <input type="text" name="motivo_consulta" placeholder="Ej: Dolor de muela / Limpieza" required>
+            </div>
+
+            <button type="submit" class="btn-submit">Agendar Cita Médica</button>
+        </form>
+    </div>
+
+    <a href="index.html" class="btn-back">Volver al Inicio</a>
+</main>
+
+<footer>
+    <p>Luna BUENO ROCHA LUIS FERNANDO - Programación</p>
+    <p>24308051280507 - 4-I</p>
+</footer>
+
+</body>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f7faf8;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    header {
+        background-color: #d8f3dc;
+        width: 100%;
+        padding: 20px 0;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    h1 {
+        color: #2d3d32;
+        font-family: 'Jua', sans-serif;
+        margin: 0;
+        font-size: 2rem;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 40px 20px;
+        flex: 1;
+    }
+
+    .form-container {
+        max-width: 500px;
+        width: 100%;
+        background: white;
+        padding: 35px;
+        border-radius: 12px;
+        box-shadow: 0 8px 24px rgba(216, 243, 220, 0.5);
+        border-top: 6px solid #b7e4c7;
+    }
+
+    .form-group {
+        margin-bottom: 22px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 600;
+        color: #4a554e;
+        font-size: 14px;
+    }
+    
+    input[type="text"], input[type="number"], select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #cfe1d4;
+        border-radius: 6px;
+        font-family: "Poppins", sans-serif;
+        font-size: 14px;
+        background-color: #fafdfb;
+        color: #333;
+        transition: all 0.3s ease;
+    }
+
+    input:focus, select:focus {
+        outline: none;
+        border-color: #95d5b2;
+        background-color: #fff;
+        box-shadow: 0 0 5px rgba(149, 213, 178, 0.5);
+    }
+
+    .btn-submit {
+        background-color: #74c69d;
+        color: white;
+        border: none;
+        padding: 14px 15px;
+        width: 100%;
+        border-radius: 6px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        font-family: "Poppins", sans-serif;
+        margin-top: 10px;
+    }
+
+    .btn-submit:hover {
+        background-color: #52b788;
+    }
+
+    .btn-back {
+        display: inline-block;
+        text-align: center;
+        margin-top: 25px;
+        color: #77887d;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+    .btn-back:hover {
+        color: #52b788;
+    }
+
+    footer {
+        width: 100%;
+        background-color: #e9f5ec;
+        padding: 15px 0;
+        text-align: center;
+        font-size: 13px;
+        color: #5c6b60;
+    }
+
+    footer p {
+        margin: 4px 0;
+        font-family: 'Poppins', sans-serif;
+    }
+</style>
+</html>
